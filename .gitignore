@@ -1,0 +1,17 @@
+# Node modules (backend & frontend)
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+
+# Environment files
+.env
+Backend/.env
+Frontend/.env
+
+# Logs
+*.log
+
+# Build folders
+frontend/build/
+frontend/dist/
+backend/dist/
